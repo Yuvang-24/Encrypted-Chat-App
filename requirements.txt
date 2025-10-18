@@ -1,0 +1,5 @@
+ttkbootstrap
+cryptography
+
+
+use this command in terminal to generate secret key (python -c "from encryption import generate_key; generate_key()")
